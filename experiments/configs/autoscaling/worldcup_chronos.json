@@ -1,0 +1,13 @@
+{
+  "data_path": "experiments/data/bytedance_paas_cpu.csv",
+  "qps_col": "qps",
+  "policies": [
+    {"name":"static","init_replicas":3},
+    {"name":"default_hpa","target":0.6},
+    {"name":"lstm_hpa","target":0.6},
+    {"name":"gru_hpa","target":0.6},
+    {"name":"chronos2_zeroshot_hpa","target":0.6},
+    {"name":"chronos_scaler","target":0.6,"cooldown":3,"p90_factor":1.15,"p50_factor":0.95}
+  ],
+  "output_csv": "experiments/results/tables/table6_autoscaling.csv"
+}

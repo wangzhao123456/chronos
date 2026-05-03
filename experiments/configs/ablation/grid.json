@@ -1,0 +1,8 @@
+{
+  "runs": [
+    {"name":"zero_uni_mean","finetune":"zero-shot","inputs":"univariate","policy":"mean","metric_csv":"experiments/results/tables/table5_forecast.csv","objective":"MAE"},
+    {"name":"full_multi_p90","finetune":"full-ft","inputs":"multivariate","policy":"p90","metric_csv":"experiments/results/tables/table5_forecast.csv","objective":"MAE"},
+    {"name":"peft_multi_cov_p90cd","finetune":"peft","inputs":"multivariate+covariates","policy":"p90+cooldown","metric_csv":"experiments/results/tables/table5_forecast.csv","objective":"MAE"}
+  ],
+  "output_csv": "experiments/results/tables/table7_ablation.csv"
+}

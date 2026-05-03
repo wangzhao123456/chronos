@@ -1,0 +1,7 @@
+{
+  "data_path": "experiments/data/bytedance_paas_cpu.csv",
+  "target_col": "target",
+  "predictions_csv": null,
+  "models": ["arima", "lstm", "gru", "patchtst", "chronos2_zeroshot", "chronos2_finetuned"],
+  "output_csv": "experiments/results/tables/table5_forecast.csv"
+}

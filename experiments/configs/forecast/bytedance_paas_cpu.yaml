@@ -1,0 +1,4 @@
+data_path: experiments/data/bytedance_paas_cpu.parquet
+target_col: target
+models: [arima, lstm, gru, patchtst, chronos2_zeroshot, chronos2_finetuned]
+output_csv: experiments/results/tables/table5_forecast.csv

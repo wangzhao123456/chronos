@@ -1,0 +1,4 @@
+finetune: [zero-shot, full-ft, peft]
+inputs: [univariate, multivariate, multivariate+covariates]
+policies: [mean, max, p90, p90+cooldown]
+output_csv: experiments/results/tables/table7_ablation.csv
