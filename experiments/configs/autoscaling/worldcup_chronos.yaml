@@ -1,0 +1,3 @@
+data_path: experiments/data/bytedance_paas_cpu.parquet
+policies: [static, default_hpa, lstm_hpa, gru_hpa, chronos2_zeroshot_hpa, chronos_scaler]
+output_csv: experiments/results/tables/table6_autoscaling.csv
